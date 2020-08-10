@@ -24,7 +24,7 @@
 账户名：root/xielong  密码：xielong
 TP安装路径：D:\Development Software\CentOS
 XPS安装路径：D:\Development\VirtualMachine\CentOS 7 64 位
-
+![](C:\Users\Xielong\Desktop\Linux截图)
 
 
 ##### 错误1:
